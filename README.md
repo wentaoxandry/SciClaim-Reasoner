@@ -234,7 +234,9 @@ For development-set evaluation, predictions can be scored with the SciClaimEval 
 
 ## Citation
 
-If you use this repository, please cite the SciClaimEval benchmark:
+If you use this repository or the SciClaim-Reasoner system, please cite our system paper. The BibTeX entry will be added here after the paper is finalized or published.
+
+Please also cite the SciClaimEval benchmark when using the task data or evaluation setting:
 
 ```bibtex
 @inproceedings{ho-etal-2026-sciclaimeval,
@@ -246,7 +248,7 @@ If you use this repository, please cite the SciClaimEval benchmark:
   pages = {11060--11071},
   address = {Palma, Mallorca, Spain},
   publisher = {European Language Resources Association (ELRA)},
-  editor = {Piperidis, Stelios and Bel, Núria and van den Heuvel, Henk and Ide, Nancy and Krek, Simon and Toral, Antonio},
+  editor = {Piperidis, Stelios and Bel, N{\'u}ria and van den Heuvel, Henk and Ide, Nancy and Krek, Simon and Toral, Antonio},
   doi = {10.63317/4ap9rg2gnwmf}
 }
 ```
